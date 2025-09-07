@@ -8,7 +8,7 @@ preview, a strip of random thumbnails to choose from, and a favorites panel wher
 - Fetches random dog images from the Dog CEO API
 - Main preview card with breed name parsed from the image URL
 - Thumbnails row (10 random dogs) — click any thumbnail to show it in the main preview
-- Add/remove favorites with a heart icon
+- Add/remove favorites with a star icon
 - Favorites panel with a scrollable grid; click a favorite to show it in the main preview
 
 ## Tech Stack
